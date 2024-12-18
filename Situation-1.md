@@ -1,3 +1,12 @@
+Nom : Zebiri Saad, Nzeyimana Akbar
+
+Classe : 2TM2
+
+Date : 18/12/2024
+
+
+
+
 ## Symptomes observés 
 
 #### 1. Les résultats montrent que les deux noms de domaine (www.woodytoys.lab et `blog.woodytoys.lab` ) se résolvent correctement vers l'adresse IP 192.168.0.4. Le serveur répond aux requêtes ICMP (ping) sans perte de paquets, confirmant que la connectivité réseau et la résolution DNS fonctionnent correctement.
