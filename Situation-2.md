@@ -85,7 +85,9 @@ Lorsque l’on tente d’accéder au site principal www.woodytoys.lab, une erreu
 Pour résoudre ce problème, il faut corriger la directive DirectoryIndex dans le fichier de configuration du Virtual Host www-woodytoys-lab.conf
 
 1. On va commencer par modifier la directive DirectoryIndex
+
 ![image](https://github.com/user-attachments/assets/e703795c-d7a9-4c02-b353-c9507760117c)
+
 ![image](https://github.com/user-attachments/assets/f785b261-9990-4afe-b637-b1f2cbf11225)
 
 2. Nous allons redemarrer le serveur Apache et tester à nouveau l'accés au site www.woodytoys.lab avec links 
